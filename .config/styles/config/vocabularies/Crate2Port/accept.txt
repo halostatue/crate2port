@@ -1,0 +1,10 @@
+(?i)zizmor
+Clippy
+Reviewdog
+Actionlint
+Ghostty
+Grinberg
+Nijhof
+Theocharis
+(?i)portfile('s)?
+Tcl
