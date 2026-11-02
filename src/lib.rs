@@ -183,7 +183,7 @@ pub fn splice_cargo_crates(portfile_contents: &str, cargo_crates_block: &str) ->
     let indent = &original_line[..original_line.len() - original_line.trim_start().len()];
 
     // Detect whether the original uses tabs so we can convert the 4-space indent
-    // in format_cargo_crates output to match
+    // in `format_cargo_crates` output to match
     let uses_tabs = indent.contains('\t');
 
     let mut output = String::new();
